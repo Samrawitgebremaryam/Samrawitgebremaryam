@@ -1,13 +1,9 @@
 <h1 align="center">Hi 👋, I'm Samrawit Gebremaryam Bahta</h1>
-<h3 align="center">A Passionate Full-Stack Developer from Ethiopia with a strong focus on Backend Development.</h3>
+<h3 align="center">Machine Learning and Backend Developer </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=samrawitgebremaryam&label=Profile%20views&color=0e75b6&style=flat" alt="samrawitgebremaryam" /> </p>
 
-- 🌱 I’m currently learning **Go, a programming language, and Gin, a web framework used to build fast and efficient web applications in Go.**
-
 - 📫 How to reach me **samrawitgebremaryam121@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1Ra3RqAlh4TkNfGapP4oXVZ7ZdPCmygh1/view?usp=sharing](https://drive.google.com/file/d/1Ra3RqAlh4TkNfGapP4oXVZ7ZdPCmygh1/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
